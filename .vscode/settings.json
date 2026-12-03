@@ -1,0 +1,32 @@
+{
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#250f70",
+    "activityBar.activeBorder": "#e7e7e7",
+    "activityBar.background": "#250f70",
+    "activityBar.foreground": "#e7e7e7",
+    "activityBar.inactiveForeground": "#e7e7e799",
+    "activityBarBadge.background": "#a93817",
+    "activityBarBadge.foreground": "#e7e7e7",
+    "activityBarTop.activeBackground": "#250f70",
+    "activityBarTop.activeBorder": "#e7e7e7",
+    "activityBarTop.background": "#250f70",
+    "activityBarTop.foreground": "#e7e7e7",
+    "activityBarTop.inactiveForeground": "#e7e7e799",
+    "commandCenter.border": "#e7e7e799",
+    "commandCenter.foreground": "#e7e7e7",
+    "sash.hoverBorder": "#250f70",
+    "statusBar.background": "#160943",
+    "statusBar.debuggingBackground": "#160943",
+    "statusBar.debuggingForeground": "#e7e7e7",
+    "statusBar.foreground": "#e7e7e7",
+    "statusBar.inactiveBackground": "#160943",
+    "statusBarItem.hoverBackground": "#250f70",
+    "statusBarItem.remoteBackground": "#8c2e13",
+    "statusBarItem.remoteForeground": "#e7e7e7",
+    "titleBar.activeBackground": "#160943",
+    "titleBar.activeForeground": "#e7e7e7",
+    "titleBar.inactiveBackground": "#16094399",
+    "titleBar.inactiveForeground": "#e7e7e799"
+  },
+  "peacock.color": "#160943"
+}
