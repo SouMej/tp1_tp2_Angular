@@ -1,6 +1,7 @@
 
-import { Component, signal } from '@angular/core';
-
+import { Component, inject, signal } from '@angular/core';
+import { Router } from '@angular/router';
+import { AuthService } from './service/auth.service';
 import {
   form,
   FormField,
@@ -19,7 +20,11 @@ import {
 })
 export class Auth {
 
-  // Liste des emails interdits
+  private readonly authService = inject(AuthService);
+  private readonly router = inject(Router);
+
+  loginError = signal(false);
+
   private blacklistedEmails = [
     'spam@gmail.com',
     'fake@gmail.com',
@@ -81,9 +86,11 @@ export class Auth {
 
     if (this.authForm().valid()) {
 
-      console.log({
-        email: this.credentials().email,
-        password: this.credentials().password
+        this.loginError.set(false);
+
+      this.authService.login(this.credentials()).subscribe({
+        next: () => this.router.navigate(['/cv']),
+        error: () => this.loginError.set(true),
       });
 
     }

@@ -29,7 +29,7 @@ export class CvService {
     { id: 3, name: 'Hanafi', firstname: 'Rayen', age: 22, cin: '08123456', job: 'Ingénieur Blockchain ', path: 'images/rayen.jpg' },
     { id: 4, name: 'Daoud', firstname: 'Mariem', age: 22, cin: '11223344', job: 'Développeuse', path: 'images/mariem.jpeg' },
     { id: 5, name: 'Kchaou', firstname: 'Zaineb', age: 22, cin: '22334455', job: 'Développeuse', path: 'images/zaineb.jpeg' },
-    { id: 6, name: 'Slim', firstname: 'Nour Nejia', age: 22, cin: '33445566', job: 'Développeuse', path: 'images/nour.jpeg' },
+    { id: 6, name: 'Slim', firstname: 'Nour Nejia', age: 22, cin: '33445566', job: 'Ingénieure réseaux ', path: 'images/nour.jpeg' },
   ];
 
   cvs = signal<Cv[]>(this.cvInitials);

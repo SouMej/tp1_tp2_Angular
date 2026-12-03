@@ -57,7 +57,12 @@
       }
 
     </div>
-
+    <!-- ERREUR DE LOGIN (réponse de l'API) -->
+    @if (loginError()) {
+      <div class="alert alert-danger" role="alert">
+        Email ou mot de passe incorrect.
+      </div>
+    }
     <!-- BOUTON -->
     <button
       type="submit"

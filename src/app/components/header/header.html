@@ -8,7 +8,10 @@
       <a class="nav-link" routerLink="/rainbow" routerLinkActive="active">Rainbow</a>
       <a class="nav-link" routerLink="/cv" routerLinkActive="active">CV</a>
       <a class="nav-link" routerLink="/week-todo" routerLinkActive="active">Week Todo</a>
-      <a class="nav-link" routerLink="/auth" routerLinkActive="active">Authentification</a>
-    </div>
+      @if (authService.isAuthenticated()) {
+        <button type="button" class="nav-link btn btn-link" (click)="logout()">Logout</button>
+      } @else {
+        <a class="nav-link" routerLink="/auth" routerLinkActive="active">Authentification</a>
+      }    </div>
   </div>
 </nav>
