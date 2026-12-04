@@ -6,8 +6,10 @@ import { Rainbow } from './rainbow/rainbow';
 import { CvComponent } from './cv/cv/cv.component';
 import { DetailPageComponent } from './cv/detail-page/detail-page.component';
 import { WeekTodoComponent } from './week-todo/week-todo.component';
-import { Auth } from './auth/auth';   // ← ajouté
+import { Auth } from './auth/auth';
 
+import { authGuard } from './auth/guards/auth-guard';
+import { guestGuard } from './auth/guards/guest-guard';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'color', pathMatch: 'full' },
@@ -15,10 +17,11 @@ export const routes: Routes = [
   { path: 'ttc', component: Ttc },
   { path: 'mini-word', component: MiniWord },
   { path: 'rainbow', component: Rainbow },
-  { path: 'cv', component: CvComponent },
-  { path: 'cv/:id', component: DetailPageComponent },
-  { path: 'week-todo', component: WeekTodoComponent },
-  { path: 'auth', component: Auth },               // ← ajouté
 
-  // Les autres membres ajouteront leurs routes ici
+  { path: 'cv', component: CvComponent, canActivate: [authGuard] },
+  { path: 'cv/:id', component: DetailPageComponent, canActivate: [authGuard] },
+
+  { path: 'week-todo', component: WeekTodoComponent },
+
+  { path: 'auth', component: Auth, canActivate: [guestGuard] },
 ];
